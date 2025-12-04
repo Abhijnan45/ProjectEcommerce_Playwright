@@ -1,0 +1,26 @@
+{
+  "name": "playwright_ecommerce_project",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "test:e2e": "npx playwright test tests/ui/Ecommerce_e2eflow.spec.js --headed",
+    "test:dev": "set ENV=dev && npx playwright test tests/ui/Ecommerce_e2eflow.spec.js --headed --project=chromium",
+  "test:qa": "set ENV=qa && npx playwright test tests/ui/Ecommerce_e2eflow.spec.js --headed --project=chromium"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@playwright/test": "^1.56.1",
+    "allure-playwright": "^3.4.2"
+  },
+  "dependencies": {
+    "cross-env": "^10.1.0",
+    "csv-parse": "^6.1.0",
+    "dotenv": "^17.2.3",
+    "fs-extra": "^11.3.2",
+    "xlsx": "^0.18.5"
+  }
+}
